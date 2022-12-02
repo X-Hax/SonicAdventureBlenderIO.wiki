@@ -1,0 +1,1 @@
+You can find the addon manual [here](https://x-hax.github.io/SonicAdventureBlenderIODocs/)
